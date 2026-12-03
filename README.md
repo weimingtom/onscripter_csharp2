@@ -1,6 +1,8 @@
 # onscripter_csharp2
 [WIP] port onscripter-en to csharp by AI DeepSeek V4.1 Flash for back porting to weimingtom/onscripter_csharp
 
+## **注意注意注意：我已经把这个项目手工改回去.NET 4.5了**
+
 # ONScripter C# / WinForms 移植
 
 把 `vc6/` 目录中的 **ONScripter-EN**（C++ / SDL 1.2）移植为 **C# (.NET 8) + WinForms** 工程。
