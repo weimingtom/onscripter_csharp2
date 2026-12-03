@@ -5,7 +5,7 @@
 
 把 `vc6/` 目录中的 **ONScripter-EN**（C++ / SDL 1.2）移植为 **C# (.NET 8) + WinForms** 工程。
 
-![运行截图](demo/screenshot.png)
+![运行截图](./screenshot.png)
 
 ## 1. 构建与运行
 
