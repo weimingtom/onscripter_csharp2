@@ -1,0 +1,18 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+# SharpDevelop 4.4
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ONScripter", "ONScripter.csproj", "{223272B3-C07E-4072-B562-3E3DC456993E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{223272B3-C07E-4072-B562-3E3DC456993E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{223272B3-C07E-4072-B562-3E3DC456993E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{223272B3-C07E-4072-B562-3E3DC456993E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{223272B3-C07E-4072-B562-3E3DC456993E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+EndGlobal

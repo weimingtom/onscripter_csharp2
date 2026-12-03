@@ -1,0 +1,9 @@
+;mode640
+*start
+bg #204060,1
+lsp 10,":c;box.bmp",0,430,40
+textwindow 20,320,600,140,26,#101010
+fontcolor #ffffff
+你好，ONScripter！这是 C# WinForms 移植版。
+图像与文字渲染测试成功。
+end
